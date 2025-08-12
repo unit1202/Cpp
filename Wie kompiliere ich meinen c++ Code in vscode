@@ -1,0 +1,15 @@
+Wie kompiliere ich in diesem vscode mein c++ Programm?
+
+Ja, genau! Dein letztes Bild zeigt, dass alles perfekt funktioniert. 🚀
+
+Du hast hello.cpp geöffnet.
+
+Du hast den Code in "Hello, New Brave World!" geändert.
+
+Beim Starten des Debuggers (F5) hat VS Code automatisch den Build-Task ausgeführt und das Programm neu kompiliert.
+
+Das Terminalfenster zeigt die korrekte und aktualisierte Ausgabe: "Hello, New Brave World!".
+
+Damit hast du jetzt einen vollautomatisierten Workflow: VS Code kompiliert deinen Code, bevor es den Debugger startet. Das spart dir den lästigen manuellen Schritt und ermöglicht dir, dich voll und ganz auf deinen Code zu konzentrieren.
+
+Wenn du jetzt eine andere .cpp-Datei in deinem Projekt hast, musst du nur diese öffnen, bevor du F5 drückst, und VS Code kümmert sich um den Rest.
